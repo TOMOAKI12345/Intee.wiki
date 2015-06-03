@@ -8,11 +8,12 @@ Our principles are as follows:
 
 Current banking system, even if no interest banking system, centralized companies, organizations are doing the job, such as risk management, providing liquidity, auditing the borrowers. So they need the fee and profits for that.
 
-However in a decentralized way, there is no centralized authority, and do not do anythings such as risk management, providing liquidity, auditing the borrowers by human effort. Intee system automatically provides  as much as possible in a decentralized way. Imagine now mega banks takes $10 billion dollars, but you can be free from the system and your interest payment. As you can see below, interest based economy only profits roughly top 10% of riches.
+However in a decentralized way, there is no centralized authority, human jobs for risk management, providing liquidity, and auditing borrowers. Intee system automatically provides these system as much as possible in a decentralized way.
+The most merit for users are dramatically cost reduction to the borrowers. Imagine now each mega banks roughly takes $10 billion dollars for their jobs, but you can be free from the system and your interest payment. As you can see below in German case, interest based economy only profits roughly top 10% of riches. Others pay interest more than earning by interest.
 
 And also even no one do not do auditing, risk management, human checking to the borrowers and saver, the Intee system itself provides decentralized incentivised punishment system toward those who do not return moeny. As you can see from [Vitalik Buterin: Cryptoeconomic Protocols In the Context of Wider Society](https://www.youtube.com/watch?v=S47iWiKKvLA), crypto based decentralized economy model has incentive.
 
-The some of the interest-free aspects ideas coming from islamic financial system. Islamic banking system are as follows:
+The some of the interest-free aspects ideas coming from islamic financial system. The systems priciples are as follows:
 
 1. No interest (Riba)
 2. No uncertainity and gambling system (Gharah)
@@ -20,8 +21,7 @@ The some of the interest-free aspects ideas coming from islamic financial system
 
 And basically islamic financial system is asset-backed risk-sharing financial system. Due to the fact, after lehman shock islamic finance system gather attention, and from 2003 to 2013 the total amount of islamic financial system 10 times more from [IMF report](http://www.imf.org/external/themes/islamicfinance/)
 
-And other example of interest free banking system in the today's world is JAK Members bank.
-The world biggest local community style interest free bank is [JAK Members bank](http://en.wikipedia.org/wiki/JAK_Members_Bank), they provide interest free banking & financing system to JAK members in Sweden. They audit the customers and decide the membership and affodable budget they can borrow depending on "saving points". Written on [Margrit Kennedy's paper](http://issuu.com/margritkennedy/docs/bue_eng_interest/2), her stats is really showing what the interest based system is by showing the paid and gained for each income level people.
+And other example of interest free banking system in the today's world is [JAK Members bank.](http://en.wikipedia.org/wiki/JAK_Members_Bank), they provide interest free banking & financing system to JAK members in Sweden. They audit the customers and decide the membership and affodable budget they can borrow depending on "saving points". Written on [Margrit Kennedy's paper](http://issuu.com/margritkennedy/docs/bue_eng_interest/2), her stats is really showing what the interest based system is by showing the paid and gained for each income level people.
 ![Comparison-of-interest-paid-and-gained](http://i.imgur.com/7KKHOyp.png)
 
 Their principle is as follows:
