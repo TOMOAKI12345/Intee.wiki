@@ -6,6 +6,12 @@ Our principles are as follows:
 2. Decentralized banking system.
 3. Decentralized reporting system for those who do not return money.
 
+Current banking system, even if no interest banking system, centralized companies, organizations are doing the job, such as risk management, providing liquidity, auditing the borrowers. So they need the fee and profits for that.
+
+However in a decentralized way, there is no centralized authority, and do not do anythings such as risk management, providing liquidity, auditing the borrowers by human effort. Intee system automatically provides  as much as possible in a decentralized way. Imagine now mega banks takes $10 billion dollars, but you can be free from the system and your interest payment. As you can see below, interest based economy only profits roughly top 10% of riches.
+
+And also even no one do not do auditing, risk management, human checking to the borrowers and saver, the Intee system itself provides decentralized incentivised punishment system. As you can see from his video about Cryptoeconomy presentation, 
+
 The idea comes from islamic financial system. Islamic banking system are as follows:
 
 1. No interest
@@ -24,103 +30,43 @@ Their principle is as follows:
 * Interest favours projects which yield high profits in the short term
 * The loans is applied to Sweden residents,
 
+These two example showing interest free banking system is actually working in current world, with locally and not-efficient system.
+
 ### Can a banking system operates truly interest-free ? 
 Yes, currently we have two types of interest free banking system. One is the interest free, asset backed banking system, like Islamic Finance, or the other is community based intrest free banking system, like JAK Members bank. 
 
 The former type of banking system can be achieved by providing interest free and transaction fee free to the centralized banking system is possible. Look at the Bitcoin system, there are many financial transactions but you only have to pay to the decentraliezd network for each transaction per less than  $0.001 or so. 
 
+
 ### The problems of decentralized interest free banking system is:
 
 #### Interest free aspect:
-1. People more likely to borrow money than save money.
+* People more likely to borrow money than save money.
 
 #### Decentralized, anonymous aspect:
-2. Less restriction/punishment for those who do not return money than traditional financial service. 
+*  Less restriction/punishment for those who do not return money than traditional financial service. 
 
 #### P2P Banking aspect
-3. In 2015, there is no decentralized reputation system for each accounts, so it's difficult for us to judge one account/address trustable or not, and get the security from it.
+*  In 2015, there is no decentralized reputation system for each accounts, so it's difficult for us to judge one account/address trustable or not, and get the security from it.
 
 
 To solve these problems around decentralized interest free banking system, there is need for Intee system. 
 
 
-### Untradable saving points
+### Ethically 
 
-Saving points are untradable. In other words, you can not buy and sell "how much you can borrow". So how the new accounts can borrow crypto pool ? In that case user have to get 
-In Proof of Stake systems, you can lend your stake, or say delegate your stake to .
+> Interest is the system bringing money from poor to rich.
 
-The total amount of saving points is fixed, after the launch of Intee. Saving points are tokens for showing how much user saves for how many months. It is tradable token, so can donate and exchange the tokens possible.
-As referring to the Augur, decentralized prediction market reporting system, Intee will implement the enforcement to  
+> Can donate "saving points" for people who need money.
 
+> Decentralization is the revelation of freedom and privacy
 
-
-He clicks on ‘Create Event’. Here, he enters the necessary information about this event (Fig. 2):
-• Description: a short description of the event.
-• Type: binary (yes or no), scalar (numeric), or cat-
-egorical
-• Range of valid answers: yes/no/maybe for boolean, the minimum and maximum allowed values for scalar.
-• Topic: the category the event falls into. Topics are created by users, and can be as fine-grained as users want them to be – examples might be ‘politics’, ‘sci- ence’, ‘funny cat videos’, ‘serious cat videos’, and so on.
-
-
-### The difference between Intee and P2P lending system
-
-
-2. No centralized authority, no transaction fee to them.
-
-Current banking system, even if no interest banking system, centralized companies, organizations are doing the job, such as risk management, providing liquidity, auditing the borrowers. So they need the fee and profits for that.
-
-However in a decentralized way, Intee, and the dev team do not do anythings such as risk management, providing liquidity, auditing the borrowers by human, and also throw away any fees and profits from it. 
-
-So borrowers and savers does not have to pay for the fee. And the savers are able to earn the right to borrow, or voluntarily donate the right to borrow he earns to poors.Intee should care that investor should know the counterparty higher risk, and savers investment often fails to reach.
-
-3. Decentralized reporting system
-[Darkleaks](https://medium.com/@ZozanCudi/darkleaks-information-blackmarket-1ee5ac28c892) is information black market which rewards the leaker for the secret.It can be used for accusation of internal company corruption or somethings. Anonymity is not always trustless, sometimes like the darkleaks aiming to, increase the transparency of the world state. In Intee case, the reporter will report those addresses who do not return money to Intee.
-The reporters a part of information about their addresses to the web, and people using Intee sends the "saving points" to a part of information's address. Then top 5 information automatically revealed after certain period of voting time, and the reporter, and people who bets on the information get the revenue as 'saving points'.
-A person do not return money, his address is automatically published on blockchain as a person who do not return money. Intee users can see the address, if users know the address information, such as the cheater's address have the record of trading with UK exchange which allows only UK residents to trade.Then the reporter provides a part of information he knows the UK exchange address, and publish to Intee.
-
-Other Intee users bets on the information assuming which is useful to arrest the person who do not pay back money, then after certain period time, if the information is listed on top of the useful information, all information is published on blockchain as a information to punish a person who does not return money to Intee. It might be toe UK police and UK exchange, and he can be arrested or go into trial.This is decentralized reporing, and punishment system.
-
-### A. Loan application from borrower
-Borrower provides sufficient anonymous information to borrow the money from the community funds. To prevent bot attack, borrower has to unlock his primary account, and pay some ether for the appication. Then Intee can prevent one account accounts for a lot of loan applications on the queue. Borrow application 
-
-
-### B. Calculation of the priority of the loan
-We will calculate loan application priority accoring to the 1. Bitcoin address informatoin, 2 The amount he wants to borrow 3. email 4. Date he expects to return 5. Loan application date. According to the priority, which is public, loan application will be transacted one by one automatically.If richer bitcoin address, higher loan amount, not business email, longer the term of repayment, later loan application date, then his priority will be so low. Then late comers can easily take oveer you, and your turn will be difficult to come.
-
-### C. Loan application listed to the queue
-According to the calculation of the priority of the loan, the loan application in queue. When his turn comes, automatically his subscription to the community fund start.
-
-### D. Borrower borrow money in his turn
-When borrow money from the Intee fund, the user have to input his primary account password. One of the reason for this is to reduce bot attack. If there is no input of primary account (eth.coinbase), we de-rank the appilcation to the bottom of the queue.
-
-### E-1(finish). Borrower return money by the term of repayment
-Borrower return money to the ethereum address he borrow the money from.
-The system will automatically check the From, amount. If it is filled up, then no problem.
-
-### F-1(finish) Borrower get back the saving points he have escrowed in order to get the load.
-After returning the by the deadline, he can get the return of saving points. So he has achieved interest free borrowing.
-
-### E-2. Borrower can not return money by the term of repayment
-If Borrower can not rerurn money by the term of repayment, there is no way for the borrower to avoid following steps and his privacy will be published. And the fee for publishing his information is from his escrowed saving points.
-
-### F-2. Listing the person do not return the money
-Intee automatically those who do not return the money by the limit. After published on the "Those who do not return" view, no body can delete it.This listing is up to date order, and can search by the address or the comment attached to.
-
-### G. An Intee users report the address information who do not return the money
-Intee users can report the information related to the address, which do on re
-> Intee users' motivation to cooperate to punish the person in order to get the points.
-
-### H. A partial information of the report is listed on the "Those who do not return" page
-
-### I. Persons using Intee is going to bet a partial information.
-By betting saving points, they will support a partial information they think majority people will support. As [Vitarik Buterin](http://en.wikipedia.org/wiki/Vitalik_Buterin), Ethereum founder, shows on the article, [ShellingCoin](https://blog.ethereum.org/2014/03/28/schellingcoin-a-minimal-trust-universal-data-feed/), truth will be most betted. 
-
-### J. Most supported partial information is revealed and published to the network, then finally the reporter and supporter get the share of revenue.
 
 ### Examples of interest free banking system: 
 
 Swedish JAK members bank doing the interest-free banking system in Sweden.
-JAK uses a system of “Savings Points” in order to balance
+JAK uses a system of “Savings Points” in order to give incentive for savers. Saver will use the saving points to borrow money from community funds. The saving points are not tradable. Current default rate of their banking system is 4 % or so, and community funds thrives for now.
+One reaon
 
 
 ### Examples of bitcoin based banking system: 
@@ -156,10 +102,65 @@ However the problems is high interest rate for borrowers, and there are no way f
 Such as if you want to borrow money anonymously interest rate per month is 64% or so, if in a week, 101%, even in a year, 13% per month. This maybe because BtcJam have to do much tasks for auditing and settlement to provide reliable services to borrowers and investors(savers).
 
 
-### Saving points 
-Given the choice of borrowing without interest or
-saving without interest, most of us would gladly
-choose borrowing.
+
+
+## Entire stories of Intee
+
+### A. Loan application from borrower
+Borrower provides sufficient anonymous information to borrow the money from the community funds. To prevent bot attack, borrower has to unlock his primary account, and pay some ether for the appication. Then Intee can prevent one account accounts for a lot of loan applications on the queue. Borrow application 
+
+
+### B. Calculation of the priority of the loan
+We will calculate loan application priority accoring to the 1. Bitcoin address informatoin, 2 The amount he wants to borrow 3. email 4. Date he expects to return 5. Loan application date. According to the priority, which is public, loan application will be transacted one by one automatically.If richer bitcoin address, higher loan amount, not business email, longer the term of repayment, later loan application date, then his priority will be so low. Then late comers can easily take oveer you, and your turn will be difficult to come.
+
+### C. Loan application listed to the queue
+According to the calculation of the priority of the loan, the loan application in queue. When his turn comes, automatically his subscription to the community fund start.
+
+### D. Borrower borrow money in his turn
+When borrow money from the Intee fund, the user have to input his primary account password. One of the reason for this is to reduce bot attack. If there is no input of primary account (eth.coinbase), we de-rank the appilcation to the bottom of the queue.
+
+### E-1(finish). Borrower return money by the term of repayment
+Borrower return money to the ethereum address he borrow the money from.
+The system will automatically check the From, amount. If it is filled up, then no problem.
+
+### F-1(finish) Borrower get back the saving points he have escrowed in order to get the load.
+After returning the by the deadline, he can get the return of saving points. So he has achieved interest free borrowing.
+
+### E-2. Borrower can not return money by the term of repayment
+If Borrower can not rerurn money by the term of repayment, there is no way for the borrower to avoid following steps and his privacy will be published. And the fee for publishing his information is from his escrowed saving points.
+
+### F-2. Listing the person do not return the money
+Intee automatically those who do not return the money by the limit. After published on the "Those who do not return" view, no body can delete it.This listing is up to date order, and can search by the address or the comment attached to.
+
+### G. An Intee users report the address information who do not return the money
+Intee users can report the information related to the address, which do on re
+> Intee users' motivation to cooperate to punish the person in order to get the points.
+
+### H. A partial information of the report is listed on the "Those who do not return" page
+After Intee person submit the information about those who do not return, "partial" will be published. After submitting information, a partial information will be published to Intee's "Those who do not return" page.
+
+### I. Persons using Intee is going to bet a partial information.
+By betting saving points, they will support a partial information they think majority people will support. As [Vitarik Buterin](http://en.wikipedia.org/wiki/Vitalik_Buterin), Ethereum founder, shows on the article, [ShellingCoin](https://blog.ethereum.org/2014/03/28/schellingcoin-a-minimal-trust-universal-data-feed/), truth will be most betted. 
+
+### J. Most supported partial information is revealed and published to the network, then finally the reporter and supporter get the share of revenue. 
+The reporter: 
+{equation of the reporter incentive}
+
+The supporter: 
+{equation of the supporter incentive}
+
+
+### Untradable saving points
+
+Saving points are untradable. In other words, you can not buy and sell "how much you can borrow". So how the new accounts can borrow crypto pool ? In that case user have to get 
+In Proof of Stake systems, you can lend your stake, or say delegate your stake to.
+It takes the concept of "deposit time * amount of deposit money" concept, like CoinAge.
+
+
+The total amount of saving points is fixed, after the launch of Intee. Saving points are tokens for showing how much user saves for how many months. It is tradable token, so can donate and exchange the tokens possible.
+As referring to the Augur, decentralized prediction market reporting system, Intee will implement the enforcement to  
+
+Given the choice of borrowing without interest or saving without interest, most of us would gladly choose borrowing.
 
 For example, assuming a Savings Factor of 0.9,
 we have1:
@@ -179,11 +180,8 @@ administration costs. Members also pay 200 SEK
 (about €22) when they first join JAK and 200
 SEK per year as a membership fee.
 
-It takes the concept of "deposit time * amount of deposit money" concept, like CoinAge
 
-
-
-### Scenario
+### Scenario of each users.
 
 For savers: 
 
@@ -212,14 +210,6 @@ For reporters:
 3. If the partial information is supported by some amount of user, then the entire information of the report will be revealed.
 
 
-### Ethically 
-
-> Interest is the system bringing money from poor to rich.
-
-> Can donate "saving points" for people who need money.
-
-> Decentralization is the revelation of freedom and privacy
-
 
 ### Techs ideas for Decentralized Interest Free Banking Systems
 
@@ -236,6 +226,12 @@ Then we will use these information as a reference for the accounts.
 ### 3. Decentralized Punishment for those who do not return money
 
 The biggest problem of almost anonymous P2P lending system is that there is no immediate punishment to the breachers. Intee system shows breachers address, and victim lender's address. Someone knows the breachers address information, can send message to the lender. Then the someone who knows the breacher information sell the information to the victim lender. The victim lender decide the reporter's information is trustable or not by seeing the some of the proof from the reporter. For example the reporter can provide proof about the breacher's address have the transaction with UK exchange which only allows UK people, then the breacher can be arrested by giving the connection to the UK exchange and UK police. Such a kind of incentivized repoter system will be actually working and this will be deterrent the crime. As [these kind of news](http://www.fbi.gov/sanfrancisco/press-releases/2015/former-federal-agents-charged-with-bitcoin-money-laundering-and-wire-fraud) are also fear to criminals.
+
+[Darkleaks](https://medium.com/@ZozanCudi/darkleaks-information-blackmarket-1ee5ac28c892) is information black market which rewards the leaker for the secret.It can be used for accusation of internal company corruption or somethings. Anonymity is not always trustless, sometimes like the darkleaks aiming to, increase the transparency of the world state. In Intee case, the reporter will report those addresses who do not return money to Intee.
+The reporters a part of information about their addresses to the web, and people using Intee sends the "saving points" to a part of information's address. Then top 5 information automatically revealed after certain period of voting time, and the reporter, and people who bets on the information get the revenue as 'saving points'.
+A person do not return money, his address is automatically published on blockchain as a person who do not return money. Intee users can see the address, if users know the address information, such as the cheater's address have the record of trading with UK exchange which allows only UK residents to trade.Then the reporter provides a part of information he knows the UK exchange address, and publish to Intee.
+
+Other Intee users bets on the information assuming which is useful to arrest the person who do not pay back money, then after certain period time, if the information is listed on top of the useful information, all information is published on blockchain as a information to punish a person who does not return money to Intee. It might be toe UK police and UK exchange, and he can be arrested or go into trial.This is decentralized reporing, and punishment system.
 
 ###　4. "I do not need Saving points" system
 If savers who want to do donating by the system, they can choose not to get Saving Points. If they choose not to get, saving points is distributed to borrowers who is in borrower queue. This is because the amount of Intee funds grows, more people can borrow money from it. 
