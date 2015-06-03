@@ -10,13 +10,13 @@ Current banking system, even if no interest banking system, centralized companie
 
 However in a decentralized way, there is no centralized authority, and do not do anythings such as risk management, providing liquidity, auditing the borrowers by human effort. Intee system automatically provides  as much as possible in a decentralized way. Imagine now mega banks takes $10 billion dollars, but you can be free from the system and your interest payment. As you can see below, interest based economy only profits roughly top 10% of riches.
 
-And also even no one do not do auditing, risk management, human checking to the borrowers and saver, the Intee system itself provides decentralized incentivised punishment system. As you can see from his video about Cryptoeconomy presentation, 
+And also even no one do not do auditing, risk management, human checking to the borrowers and saver, the Intee system itself provides decentralized incentivised punishment system toward those who do not return moeny. As you can see from [Vitalik Buterin: Cryptoeconomic Protocols In the Context of Wider Society](https://www.youtube.com/watch?v=S47iWiKKvLA), crypto based decentralized economy model has incentive.
 
-The idea comes from islamic financial system. Islamic banking system are as follows:
+The some of the interest-free aspects ideas coming from islamic financial system. Islamic banking system are as follows:
 
-1. No interest
-2. No uncertainity and gambling system
-3. No against islam principle.
+1. No interest (Riba)
+2. No uncertainity and gambling system (Gharah)
+3. No against islam principle. (Haram)
 
 And basically islamic financial system is asset-backed risk-sharing financial system. Due to the fact, after lehman shock islamic finance system gather attention, and from 2003 to 2013 the total amount of islamic financial system 10 times more from [IMF report](http://www.imf.org/external/themes/islamicfinance/)
 
@@ -66,13 +66,12 @@ To solve these problems around decentralized interest free banking system, there
 
 Swedish JAK members bank doing the interest-free banking system in Sweden.
 JAK uses a system of “Savings Points” in order to give incentive for savers. Saver will use the saving points to borrow money from community funds. The saving points are not tradable. Current default rate of their banking system is 4 % or so, and community funds thrives for now.
-One reaon
 
 
 ### Examples of bitcoin based banking system: 
 
 #### A. [Flexcoin](http://flexcoin.com/)
-flexcoin is bitcoin banking system 
+Flexcoin is bitcoin banking system 
 1. Centralized banking system with customer auditing service
 2. There is interest as a discount service
 However they have already closed.
@@ -101,9 +100,6 @@ The reason they have largely success is much social connected system. As you can
 However the problems is high interest rate for borrowers, and there are no way for lenders to avoid interest.
 Such as if you want to borrow money anonymously interest rate per month is 64% or so, if in a week, 101%, even in a year, 13% per month. This maybe because BtcJam have to do much tasks for auditing and settlement to provide reliable services to borrowers and investors(savers).
 
-
-
-
 ## Entire stories of Intee
 
 ### A. Loan application from borrower
@@ -117,7 +113,7 @@ We will calculate loan application priority accoring to the 1. Bitcoin address i
 According to the calculation of the priority of the loan, the loan application in queue. When his turn comes, automatically his subscription to the community fund start.
 
 ### D. Borrower borrow money in his turn
-When borrow money from the Intee fund, the user have to input his primary account password. One of the reason for this is to reduce bot attack. If there is no input of primary account (eth.coinbase), we de-rank the appilcation to the bottom of the queue.
+When borrow money from the Intee fund, the user have to input his primary account password. One of the reason for this is to reduce bot attack. If there is no input of primary account (eth.coinbase), we de-rank the application to the bottom of the queue.
 
 ### E-1(finish). Borrower return money by the term of repayment
 Borrower return money to the ethereum address he borrow the money from.
@@ -133,8 +129,7 @@ If Borrower can not rerurn money by the term of repayment, there is no way for t
 Intee automatically those who do not return the money by the limit. After published on the "Those who do not return" view, no body can delete it.This listing is up to date order, and can search by the address or the comment attached to.
 
 ### G. An Intee users report the address information who do not return the money
-Intee users can report the information related to the address, which do on re
-> Intee users' motivation to cooperate to punish the person in order to get the points.
+Intee users can report the information related to the address, which do not return the money. Intee users' motivation to cooperate to punish the person in order to get the points.
 
 ### H. A partial information of the report is listed on the "Those who do not return" page
 After Intee person submit the information about those who do not return, "partial" will be published. After submitting information, a partial information will be published to Intee's "Those who do not return" page.
@@ -156,27 +151,19 @@ Saving points are untradable. In other words, you can not buy and sell "how much
 In Proof of Stake systems, you can lend your stake, or say delegate your stake to.
 It takes the concept of "deposit time * amount of deposit money" concept, like CoinAge.
 
-
 The total amount of saving points is fixed, after the launch of Intee. Saving points are tokens for showing how much user saves for how many months. It is tradable token, so can donate and exchange the tokens possible.
 As referring to the Augur, decentralized prediction market reporting system, Intee will implement the enforcement to  
 
-Given the choice of borrowing without interest or saving without interest, most of us would gladly choose borrowing.
-
-For example, assuming a Savings Factor of 0.9,
-we have1:
-€100   1 Month   0.9 = 90 Savings Points
-The Savings Factor varies with the type of deposit
-account and is lowest for demand accounts
-where savings can be withdrawn at any time
-(about 0.7).
-
+For example, assuming a Savings Factor of 0.9, we have €100   1 Month   0.9 = 90 Savings Points
+The Savings Factor varies with the account's rich factor.
+And user can use untradable saving points with their own rate exchanged with ether or other crypto currencies.
+If he uses the saving points for less crypto, then he can get high priority, and in the opposite case he can get less priority in order to borrow crypto from Intee pool
 
 ## Secure deposit to borrow
 There is no interest charged on a loan, of course,
 but members must place 6% of the value of the
 loan on deposit for the duration of the loan, and
-additionally pay a loan fee to cover
-administration costs. Members also pay 200 SEK
+additionally pay a loan fee to cover administration costs. Members also pay 200 SEK
 (about €22) when they first join JAK and 200
 SEK per year as a membership fee.
 
@@ -215,7 +202,7 @@ For reporters:
 
 ### 1. Rich persons detector
 
-In order to prevent interest free banking system from being monopolized by some rich accounts, Intee track some level of transaction flow, and calculate the actual value of the account has. For example, a person who has 100 btc, send 1 btc to 100 accounts, and these 100 accounts send 0.01 btc to 100 accounts. Then these 10000 accounts applies the interest free banking system from these 0.01 btc, then the queue will be fully monopolized. Intee system should prevent these attacks by calculating the actual value of each 10,000 accounts, when the borrowing application comes.
+Rich persons can make many fake accounts, and borrow money interest free. One person should not take up all In order to prevent interest free banking system from being monopolized by some rich accounts, Intee track some level of transaction flow, and calculate the actual value of the account has. For example, a person who has 100 btc, send 1 btc to 100 accounts, and these 100 accounts send 0.01 btc to 100 accounts. Then these 10000 accounts applies the interest free banking system from these 0.01 btc, then the queue will be fully monopolized. Intee system should prevent these attacks by calculating the actual value of each 10,000 accounts, when the borrowing application comes.
 However there is problems, if we track the cryptocurrencies, in some cases it can reach to the same exchange system, and they sometimes put large amount of crypto currencies at one account. In that case we have to distinguish an exchange's account and a rich person's account.
 
 ###　2.Reputation chain
