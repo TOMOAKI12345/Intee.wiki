@@ -279,11 +279,11 @@ Fear for the criminal or who attempt to not to return money is to be identified 
 
 
 ### Topic 1. Bitcoin or crypto currencies are volatile? 
-Yes and no. some of the bitcoin and crypto currency banking systems were closed by bitcoin volatility in 2013 ~ 2014. However refer to the graph from [btcvol](https://btcvol.info/) current volatility on 30th May, 2015 is 1.64 %.
+Pastly some of the bitcoin and crypto currency banking systems were closed by bitcoin volatility in 2013 ~ 2014. However refer to the graph from [btcvol](https://btcvol.info/) current volatility on 30th May, 2015 is 1.64 %.
 As compared to gold 1.2 %, and fiat currencies 0.5 % ~ 1.0 %, it can be used to a way of saving.
 ![Bitcoin-volatility](http://i.imgur.com/q8Rqkxm.png)
 
-One of the reasons about going to be stabilized is that blockchain technology going to use on [Nasdaq](http://www.nasdaq.com/article/nasdaq-to-provide-trading-technology-for-bitcoin-marketplace--update-20150323-00901), and some big names, such as Blythe Masters the former youngest J.P Morgan Managing director, making the connection with Wall Street. If it's success the more stable crypto economy coming to the afterwards, [Anthony Watson](https://bitreserve.org/en/about-us/our-team/about/anthony-watson), former Nike Chief information officer currently [Bitreserve](https://bitreserve.org/) CCO.
+One of the reasons about going to be stabilized is that blockchain technology going to use on [Nasdaq](http://www.nasdaq.com/article/nasdaq-to-provide-trading-technology-for-bitcoin-marketplace--update-20150323-00901), and also some big names, such as [Blythe Masters](http://en.wikipedia.org/wiki/Blythe_Masters) the former youngest J.P Morgan Managing director, making the connection between Blockchain and Wall Street. If it's success the more stable crypto economy coming to the afterwards, [Anthony Watson](https://bitreserve.org/en/about-us/our-team/about/anthony-watson), former Nike Chief information officer currently [Bitreserve](https://bitreserve.org/) CCO.
 
 
 ### Topic 2. Sivil attacks
@@ -300,4 +300,4 @@ When Intee user would like to do Civil attack they need to have more than 1.0 sa
 
 ### Topic 3. Smart contracts:
 
-We will use smart contracts to implement on Ethereum. May, 2015 currently the frontier stage, and the release of the 
+On Ethereum, We will use smart contracts to implement Decentralized Interest Free Banking System.
