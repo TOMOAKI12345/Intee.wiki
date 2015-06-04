@@ -179,21 +179,19 @@ For example if he choose to get some points, then he will receive 0,3 point each
 So he can only use it to borrow money from the fund.
 
 For borrowers:
-1. A borrower who has 3.0 saving points by saving his money to intee, or by buying from other people can borrow money. 
-2. He declare to borrow 3.0 btc from the saving pools by 3.0 points locked to intee blockchain. This statement is recorded on blockchain, and easily trackable, and if he break the promiss to return his address is automatically published as a breacher and lose his 3.0 points.If he return within the return date, he will get back 3.0 saving points from the locked pool.
+
+1. A borrower who has 3.0 saving points by saving his money to Intee, or by buying from other people can borrow money. 
+2. He declare to borrow 3.0 btc from the saving pools by 3.0 points locked to Intee blockchain. This statement is recorded on blockchain, and easily trackable, and if he break the promise to return his address is automatically published as a breacher and lose his 3.0 points.If he return within the return date, he will get back 3.0 saving points from the locked pool.
 3. 
 
 For reporters:
 
 1. A reporter(Intee user) who know some of the information about "Those who do not return money" address, then he can post the report information attached to it. The structure is.
-
-** address **: (reporter's ethereum address)
-** partial information ** : "{string}" partial information about the address. The information is alwasy appear after the report is submitted.
-
-** entire information **: "{string}" entire information about the address. The information only appear when the report is supported by many.
+* **address** : (reporter's ethereum address)
+* **partial information** : partial information about the address. The information is alwasy appear after the report is submitted.
+* **entire information**: entire information about the address. The information only appear when the report is supported by many.
 
 2. The partial information of the report is published automatically. Other users will support or not for the report. 
-
 3. If the partial information is supported by some amount of user, then the entire information of the report will be revealed.
 
 
@@ -205,7 +203,7 @@ For reporters:
 Rich persons can make many fake accounts, and borrow money interest free. One person should not take up all In order to prevent interest free banking system from being monopolized by some rich accounts, Intee track some level of transaction flow, and calculate the actual value of the account has. For example, a person who has 100 btc, send 1 btc to 100 accounts, and these 100 accounts send 0.01 btc to 100 accounts. Then these 10000 accounts applies the interest free banking system from these 0.01 btc, then the queue will be fully monopolized. Intee system should prevent these attacks by calculating the actual value of each 10,000 accounts, when the borrowing application comes.
 However there is problems, if we track the cryptocurrencies, in some cases it can reach to the same exchange system, and they sometimes put large amount of crypto currencies at one account. In that case we have to distinguish an exchange's account and a rich person's account.
 
-###　2.Reputation chain
+### 2.Reputation chain
 
 Currently no distributed reputation measure for the accounts, however like [Project groundhog](https://www.youtube.com/watch?v=WFeJYv3PSaI),social network on Ethereum blockchain or [Augur](http://www.augur.net/), distributed prediction market, we can have reputation attached to accounts.
 Then we will use these information as a reference for the accounts.
@@ -220,11 +218,11 @@ A person do not return money, his address is automatically published on blockcha
 
 Other Intee users bets on the information assuming which is useful to arrest the person who do not pay back money, then after certain period time, if the information is listed on top of the useful information, all information is published on blockchain as a information to punish a person who does not return money to Intee. It might be toe UK police and UK exchange, and he can be arrested or go into trial.This is decentralized reporing, and punishment system.
 
-###　4. "I do not need Saving points" system
+### 4. "I do not need Saving points" system
 If savers who want to do donating by the system, they can choose not to get Saving Points. If they choose not to get, saving points is distributed to borrowers who is in borrower queue. This is because the amount of Intee funds grows, more people can borrow money from it. 
 The feature will be good for people who wants to be totally 'Interest free banking', and people who wants to donate voluntarily.
 
-###　5. Cost reduction in a decentralized way.
+### 5. Cost reduction in a decentralized way.
 There is no centralized authorities, and audit to customers. So there is much less maintenance fee as a banking system. Generally mega bank costs more than $10 billion for human costs for maintenancing banking & financing system. When we think about that, we can keenly feel decentralized trust-free financial system benefits by using blockchain technology.
 
 ### 6. Default rate stats
