@@ -1,5 +1,5 @@
 ## Abstract
-Intee is Decentralized interest free banking system.
+Intee is Decentralized Interest Free Banking DApp
 Our principles are as follows: 
 
 1. Interest free banking system
@@ -35,7 +35,7 @@ These two example showing interest free banking system is actually working in cu
 ### Can a banking system operates truly interest-free ? 
 Yes, currently we have two types of interest free banking system. One is the interest free, asset backed banking system, like Islamic Finance, or the other is community based intrest free banking system, like JAK Members bank. 
 
-The former type of banking system can be achieved by providing interest free and transaction fee free to the centralized banking system is possible. Look at the Bitcoin system, there are many financial transactions but you only have to pay to the decentraliezd network for each transaction per less than  $0.001 or so. 
+The former type of banking system can be achieved by providing interest free and transaction fee free to the centralized banking system is possible. Look at the Bitcoin system, there are many financial transactions but you only have to pay to the decentralized network for each transaction per less than  $0.001 or so. 
 
 
 ### The problems of decentralized interest free banking system is:
@@ -90,7 +90,7 @@ Currently closed. They say 6 % per month interest rate in the bitcoin price goin
 2. There is interest for savers.
 
 #### C. [BtcJam](https://btcjam.com/)
-BtcJam is one of the biggest P2P bitcoin based lenging platform with many customers and having big investors.They have connect borrwers and investors (savers) 49,000 btc roughly $12 mil.
+BtcJam is one of the biggest P2P bitcoin based lenging platform with many customers and having big investors.They have connect borrowers and investors (savers) 49,000 btc roughly $12 mil.
 
 1. User input based online reputation system.
 2. Settlement system with net-arb.com https://btcjam.com/legal/rules_for_borrowers
@@ -103,11 +103,11 @@ Such as if you want to borrow money anonymously interest rate per month is 64% o
 ## Entire stories of Intee
 
 ### A. Loan application from borrower
-Borrower provides sufficient anonymous information to borrow the money from the community funds. To prevent bot attack, borrower has to unlock his primary account, and pay some ether for the appication. Then Intee can prevent one account accounts for a lot of loan applications on the queue. Borrow application 
+Borrower provides sufficient anonymous information to borrow the money from the community funds. To prevent bot attack, borrower has to unlock his primary account, and pay some ether for the application. Then Intee can prevent one account accounts for a lot of loan applications on the queue. Borrow application 
 
 
 ### B. Calculation of the priority of the loan
-We will calculate loan application priority accoring to the 1. Bitcoin address informatoin, 2 The amount he wants to borrow 3. email 4. Date he expects to return 5. Loan application date. According to the priority, which is public, loan application will be transacted one by one automatically.If richer bitcoin address, higher loan amount, not business email, longer the term of repayment, later loan application date, then his priority will be so low. Then late comers can easily take oveer you, and your turn will be difficult to come.
+We will calculate loan application priority according to the 1. Bitcoin address information, 2 The amount he wants to borrow 3. email 4. Date he expects to return 5. Loan application date. According to the priority, which is public, loan application will be transacted one by one automatically.If richer bitcoin address, higher loan amount, not business email, longer the term of repayment, later loan application date, then his priority will be so low. Then late comers can easily take over you, and your turn will be difficult to come.
 
 ### C. Loan application listed to the queue
 According to the calculation of the priority of the loan, the loan application in queue. When his turn comes, automatically his subscription to the community fund start.
@@ -236,7 +236,7 @@ Show on top of  Intee user interface, the status of the amount of reserved crypt
 
 We will calculate loan application priority by these calculated informations:
 
-1. Etheruem address information 
+1. Ethereum address information 
 2  The amount of ether he wants to borrow 
 3. Email 
 4. Date he/she expects to return 
@@ -286,7 +286,7 @@ As compared to gold 1.2 %, and fiat currencies 0.5 % ~ 1.0 %, it can be used to 
 One of the reasons about going to be stabilized is that blockchain technology going to use on [Nasdaq](http://www.nasdaq.com/article/nasdaq-to-provide-trading-technology-for-bitcoin-marketplace--update-20150323-00901), and also some big names, such as [Blythe Masters](http://en.wikipedia.org/wiki/Blythe_Masters) the former youngest J.P Morgan Managing director, making the connection between Blockchain and Wall Street. If it's success the more stable crypto economy coming to the afterwards, [Anthony Watson](https://bitreserve.org/en/about-us/our-team/about/anthony-watson), former Nike Chief information officer currently [Bitreserve](https://bitreserve.org/) CCO.
 
 
-### Topic 2. Sivil attacks
+### Topic 2. Civil attacks
 Intee system needs following things in order to prevent Civil attacks.
 According to [NEM client technical specification](https://drive.google.com/file/d/0B7wAe2jt1MMzYVJhUUFnMHQxZ1U/view),
 There are the way to mitigate Sybil attacks. We will use these:
